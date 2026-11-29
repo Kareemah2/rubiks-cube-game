@@ -3,3 +3,5 @@
 
 .cube-footer{gap:8px}.cube-buttons{gap:4px}.cube-buttons button{padding:5px 6px;font-size:9px}.move-tip{gap:3px}.move-tip kbd{padding:3px 4px}@media(max-width:520px){.cube-footer{height:auto;min-height:48px;flex-wrap:wrap;justify-content:center;padding:7px}.move-tip span{display:none}.cube-buttons button{padding:5px 7px}}
 
+.drill-box{margin-top:14px;background:#20232d;border:1px solid #303440;border-radius:8px;padding:10px}.drill-heading{display:flex;justify-content:space-between;font:8px 'DM Mono';letter-spacing:1px;color:#8e94a1}.drill-moves{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}.drill-move{padding:4px 6px;border-radius:4px;background:#292d38;border:1px solid #3a3f4c;color:#aeb3bf;font:10px 'DM Mono'}.drill-move.current{border-color:#63dfa9;color:#76e2b4;background:#22312e}.drill-move.done{border-color:#477e69;color:#6fe0b0}.drill-status{margin:8px 0 0;color:#9096a2;font-size:9px}.primary-button:disabled{opacity:.4;cursor:not-allowed}.lesson-panel .lesson-progress{margin-top:12px}
+
