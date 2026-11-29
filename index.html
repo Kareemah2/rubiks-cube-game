@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10131b" />
+  <title>Cube Quest — Learn to solve</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#"><span class="brand-mark">✣</span> CUBE<span>QUEST</span></a><div class="top-note"><span class="online-dot"></span> YOUR PERSONAL CUBE COACH</div><button id="helpBtn" class="icon-button" aria-label="Show controls">?</button></header>
+    <section class="hero"><div><div class="eyebrow">THE CUBE IS YOURS</div><h1>Make every move <em>count.</em></h1><p>Learn the cube one satisfying step at a time.</p></div><div class="streak"><div class="streak-icon">✦</div><div><b id="progressLabel">0 / 7</b><small>LESSONS COMPLETE</small></div></div></section>
+    <nav class="tabs"><button class="tab active" data-mode="learn">✳ &nbsp; Learn</button><button class="tab" data-mode="practice">◷ &nbsp; Practice</button><span class="tab-indicator"></span></nav>
+    <section class="game-layout">
+      <aside class="lesson-panel panel" id="lessonPanel"><div class="panel-kicker"><span class="step-number" id="stepNumber">01</span><span id="stepCategory">FIRST LAYER</span><span class="lesson-count" id="lessonCount">01 / 07</span></div><h2 id="lessonTitle">Meet your cube</h2><p id="lessonDescription">Every face has a center piece. Centers never move, so they tell you which color belongs on each side.</p><div class="goal-box"><span>✧</span><div><b>YOUR GOAL</b><p id="lessonGoal">Take a look around the cube. Get comfortable with the controls.</p></div></div><div class="lesson-progress"><div class="progress-track"><i id="lessonProgress"></i></div><small id="progressText">GETTING STARTED</small></div><div class="lesson-actions"><button id="backLesson" class="secondary-button">← Back</button><button id="nextLesson" class="primary-button">Let’s go <span>→</span></button></div></aside>
+      <section class="cube-panel panel"><div class="cube-topline"><div><span class="live-dot"></span><span id="modeLabel">LESSON MODE</span></div><button id="resetCube" class="text-button">↻ &nbsp; Reset cube</button></div><div class="cube-stage"><canvas id="cubeCanvas" aria-label="Interactive 3D Rubik's cube"></canvas><div id="moveToast" class="move-toast"></div><div class="orientation">DRAG TO ORBIT <span>⤢</span></div></div><div class="cube-footer"><div class="move-tip"><kbd>U</kbd><kbd>D</kbd><kbd>L</kbd><kbd>R</kbd><kbd>F</kbd><kbd>B</kbd><span>turn a face</span></div><div class="cube-buttons"><button data-move="U">↑ U</button><button data-move="R">↻ R</button><button data-move="F">◉ F</button></div></div></section>
+      <aside class="stats-panel panel"><div class="timer-label">YOUR TIME</div><div id="timer" class="timer">00:00<span>.00</span></div><div class="timer-status"><i id="timerDot"></i><span id="timerStatus">READY WHEN YOU ARE</span></div><div class="stats-divider"></div><div class="stat-row"><div><span>PERSONAL BEST</span><b id="bestTime">—</b></div><div class="best-icon">↗</div></div><div class="stat-row"><div><span>PUZZLES SOLVED</span><b id="solveCount">0</b></div><div class="solve-icon">▦</div></div><div id="practiceTools" class="practice-tools hidden"><button id="scrambleBtn" class="secondary-button wide">⤨ &nbsp; New scramble</button><button id="undoBtn" class="secondary-button wide">↶ &nbsp; Undo move</button></div><div class="keyboard-hint"><span>⌨</span><p>Press <b>U D L R F B</b> to turn faces<br><small>Hold SHIFT to turn counterclockwise</small></p></div></aside>
+    </section>
+    <section class="bottom-row"><div class="lesson-list panel"><div class="section-heading"><div><div class="eyebrow">YOUR JOURNEY</div><h2>Seven steps to solved.</h2></div><span class="journey-count" id="journeyCount">0 of 7 complete</span></div><div id="lessonCards" class="lesson-cards"></div></div><div class="recent panel"><div class="eyebrow">ON YOUR RECORD</div><h2>Recent solves</h2><div id="recentList" class="recent-list"><div class="empty-recent"><span>◷</span><p>Your solves will show up here.<br>Ready to set a first time?</p></div></div></div></section>
+    <footer>TAKE YOUR TIME. THEN BEAT IT. <span>✣</span> BUILT FOR THE LOVE OF THE CUBE</footer>
+  </main>
+  <div id="modal" class="modal hidden"><div class="modal-card"><button id="closeModal" class="close-button">×</button><div class="eyebrow">QUICK GUIDE</div><h2>How to play</h2><p>Drag the cube to look around. Use face buttons or keyboard keys to turn it. Add <kbd>Shift</kbd> to reverse a turn.</p><p>In Learn mode, follow the lesson goal and move on when you’re ready. In Practice, scramble the cube and solve it against the clock.</p><button id="okModal" class="primary-button">Got it</button></div></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+
